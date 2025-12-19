@@ -100,7 +100,7 @@ This project is a **responsive personal portfolio website** built using **HTML, 
 * Mobile menu functionality is partially implemented (demo alert).
 
 ## link
-click here:
+click here:  https://almosaraj9-ops.github.io/myportfolio/
 
 
 
